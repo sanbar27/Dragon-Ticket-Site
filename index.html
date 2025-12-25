@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dragon Services | Tickets</title>
+  <meta name="description" content="Ticket bot modern pentru Discord — Support Tickets & Trade Tickets, setup rapid, panel frumos, logs și mai mult." />
+
+  <!-- OpenGraph (preview când dai link pe Discord) -->
+  <meta property="og:title" content="Dragon Services | Tickets" />
+  <meta property="og:description" content="Ticket bot modern pentru Discord — Support Tickets & Trade Tickets, setup rapid, panel frumos." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/dragon.png" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/dragon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+
+<body>
+  <div class="bg-glow"></div>
+
+  <header class="nav">
+    <div class="nav-left">
+      <img class="logo" src="assets/dragon.png" alt="Dragon Services" />
+      <div>
+        <div class="brand">Dragon Services</div>
+        <div class="subbrand">Tickets Bot</div>
+      </div>
+    </div>
+
+    <nav class="nav-right">
+      <a href="#features">Features</a>
+      <a href="#commands">Commands</a>
+      <a href="#faq">FAQ</a>
+      <a href="#setup">Setup</a>
+      <button class="btn ghost" id="themeBtn" type="button" title="Toggle glow">
+        ✨
+      </button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-left">
+        <div class="pill">
+          <span class="dot"></span>
+          Online • Fast • Clean UI
+        </div>
+
+        <h1>
+          Ticket bot <span class="grad">premium</span> pentru Discord
+        </h1>
+
+        <p class="lead">
+          Support Tickets + Trade Tickets, panel frumos, comenzi / și ?, logs, close ticket, setup rapid.
+          Fă serverul tău să arate profesionist.
+        </p>
+
+        <div class="cta">
+          <a class="btn primary" id="inviteBtn" href="#" target="_blank" rel="noreferrer">
+            ➕ Add to Discord
+          </a>
+          <a class="btn" id="supportBtn" href="#" target="_blank" rel="noreferrer">
+            💬 Support Server
+          </a>
+          <button class="btn ghost" id="copyInvite" type="button">
+            📋 Copy invite link
+          </button>
+        </div>
+
+        <div class="mini-stats">
+          <div class="stat">
+            <div class="statTop">⚡</div>
+            <div class="statBig">Instant</div>
+            <div class="statSub">Ticket creation</div>
+          </div>
+          <div class="stat">
+            <div class="statTop">🧩</div>
+            <div class="statBig">Panels</div>
+            <div class="statSub">Buttons + menus</div>
+          </div>
+          <div class="stat">
+            <div class="statTop">🔒</div>
+            <div class="statBig">Safe</div>
+            <div class="statSub">Role checks</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="card preview fade-in">
+          <div class="cardTop">
+            <div class="badge">Ticket Panel</div>
+            <div class="chips">
+              <span class="chip">Support</span>
+              <span class="chip">Trade</span>
+              <span class="chip">Logs</span>
+            </div>
+          </div>
+
+          <div class="panel">
+            <div class="panelTitle">Open a ticket</div>
+            <div class="panelDesc">Choose what you need and the bot creates a private channel.</div>
+
+            <div class="panelBtns">
+              <button class="panelBtn" type="button">🎟️ Support Ticket</button>
+              <button class="panelBtn" type="button">🤝 Trade Ticket</button>
+            </div>
+
+            <div class="smallNote">
+              Tip: admins can /close directly in ticket channels.
+            </div>
+          </div>
+        </div>
+
+        <div class="card mini fade-in delay">
+          <div class="miniRow">
+            <div class="miniIcon">✅</div>
+            <div>
+              <div class="miniTitle">Clean design</div>
+              <div class="miniText">Dark blue + black, modern cards</div>
+            </div>
+          </div>
+          <div class="miniRow">
+            <div class="miniIcon">🧠</div>
+            <div>
+              <div class="miniTitle">Easy to use</div>
+              <div class="miniText">/help public, ?help owner-only with secret commands</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <h2>Features</h2>
+      <div class="grid">
+        <div class="feature card fade-in">
+          <div class="icon">🎛️</div>
+          <div class="ftitle">Setup Panel</div>
+          <div class="ftext">Setezi categoria support/trade, roles, logs — fără stres.</div>
+        </div>
+        <div class="feature card fade-in">
+          <div class="icon">🔐</div>
+          <div class="ftitle">Permissions</div>
+          <div class="ftext">Ticket private, doar user + staff văd canalul.</div>
+        </div>
+        <div class="feature card fade-in">
+          <div class="icon">🧾</div>
+          <div class="ftitle">Logs</div>
+          <div class="ftext">Mesaje + acțiuni importante trimise în log channel.</div>
+        </div>
+        <div class="feature card fade-in">
+          <div class="icon">🧰</div>
+          <div class="ftitle">Commands</div>
+          <div class="ftext">Slash pentru toți, prefix pentru owner/admin unde e nevoie.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="commands" class="section">
+      <h2>Commands</h2>
+      <p class="muted">Click pe comandă ca să o copiezi.</p>
+
+      <div class="grid cmds">
+        <button class="cmd card" data-copy="/help">/help</button>
+        <button class="cmd card" data-copy="/close">/close</button>
+        <button class="cmd card" data-copy="?setup">?setup (owner)</button>
+        <button class="cmd card" data-copy="?help">?help (owner – includes secret cmds)</button>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <h2>FAQ</h2>
+      <div class="faq">
+        <details class="card">
+          <summary>De ce îmi zice “Finish setup” când apas pe panel?</summary>
+          <p>Dacă serverul nu are setup complet (category/roles/log channel), botul trebuie să blocheze open ticket și să arate mesajul de eroare.</p>
+        </details>
+        <details class="card">
+          <summary>Cât durează slash commands să apară în orice server?</summary>
+          <p>De obicei apar rapid, dar uneori poate dura câteva minute. Dacă folosești global commands, poate dura mai mult față de guild-only.</p>
+        </details>
+        <details class="card">
+          <summary>Pot schimba iconul din tab și din preview?</summary>
+          <p>Da. Pui poza în <code>assets/dragon.png</code> și rămâne permanent.</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="setup" class="section">
+      <h2>How to publish</h2>
+      <ol class="steps card">
+        <li>Urcă fișierele pe GitHub (index.html + assets/*).</li>
+        <li>În repo: <b>Settings → Pages</b>.</li>
+        <li>Source: <b>Deploy from a branch</b>.</li>
+        <li>Branch: <b>main</b>, folder: <b>/ (root)</b>.</li>
+        <li>Salvezi și primești linkul site-ului (github.io).</li>
+      </ol>
+    </section>
+
+    <footer class="footer">
+      <div class="footLeft">
+        <img class="logo sm" src="assets/dragon.png" alt="Dragon Services" />
+        <div>
+          <div class="brand">Dragon Services</div>
+          <div class="muted">© <span id="year"></span> • Tickets Bot</div>
+        </div>
+      </div>
+
+      <div class="footRight">
+        <a href="#top">Back to top</a>
+      </div>
+    </footer>
+  </main>
+
+  <button id="toTop" class="toTop" type="button" aria-label="Back to top">⬆️</button>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/app.js"></script>
+</body>
+<div id="top"></div>
+</html>
